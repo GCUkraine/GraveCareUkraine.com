@@ -15,7 +15,7 @@ permalink: "info/how-to-find-a-grave-using-a-death-certificate-ru.html"
 
 Это история одного такого случая: клиент обратился к нам, имея только свидетельство о смерти, а мы, опираясь лишь на этот документ, смогли установить точное место захоронения.
 
-![найти могилу по свидетельству о смерти](info/img/how-to-find-a-grave-using-a-death-certificate-2.jpeg)
+![найти могилу по свидетельству о смерти](img/how-to-find-a-grave-using-a-death-certificate-2.jpeg)
 
 **Можно ли действительно найти могилу только по свидетельству о смерти?**
 
@@ -47,7 +47,7 @@ permalink: "info/how-to-find-a-grave-using-a-death-certificate-ru.html"
 
 Когда мы получили точную информацию, мы сразу сообщили об этом клиенту. Только после этого — когда уже было что проверять на месте — мы попросили небольшую предоплату перед выездом на кладбище. Именно тогда появился смысл переходить к следующему этапу работы.
 
-![найти могилу по свидетельству о смерти](info/img/how-to-find-a-grave-using-a-death-certificate-1.jpeg)
+![найти могилу по свидетельству о смерти](img/how-to-find-a-grave-using-a-death-certificate-1.jpeg)
 
 ## Шаг 6 — Проверка могилы на месте
 
@@ -57,7 +57,7 @@ permalink: "info/how-to-find-a-grave-using-a-death-certificate-ru.html"
 
 Когда место было подтверждено, мы обнаружили, что рядом с могилой упало дерево. Ни мы, ни клиент не знали об этом заранее. Мы выполнили согласованную уборку, а удаление дерева предложили как отдельную услугу с отдельной сметой, не включая эти работы в стоимость без предварительного согласования.
 
-![найти могилу по свидетельству о смерти и убрать](info/img/how-to-find-a-grave-using-a-death-certificate-3.jpeg)
+![найти могилу по свидетельству о смерти и убрать](img/how-to-find-a-grave-using-a-death-certificate-3.jpeg)
 
 ## Шаг 8 — Окончательная оплата после завершения работы
 
@@ -74,7 +74,7 @@ permalink: "info/how-to-find-a-grave-using-a-death-certificate-ru.html"
 [Отправить запрос на поиск >]({{ rootPath }}index-ru.html#order)
 
 Обновление от осени 2026
-![найти могилу по свидетельству о смерти - убрано и прибрано дерево](info/img/how-to-find-a-grave-using-a-death-certificate-4.jpeg)
+![найти могилу по свидетельству о смерти - убрано и прибрано дерево](img/how-to-find-a-grave-using-a-death-certificate-4.jpeg)
 
 ## Часто задаваемые вопросы
 

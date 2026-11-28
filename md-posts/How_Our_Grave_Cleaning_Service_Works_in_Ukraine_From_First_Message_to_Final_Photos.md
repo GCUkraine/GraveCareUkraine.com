@@ -11,7 +11,7 @@ rootPath: "../"
 permalink: "info/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.html"
 ---
 
-![How Our Grave Cleaning Service Works in Ukraine: From First Message to Final Photos](info/img/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.jpeg)
+![How Our Grave Cleaning Service Works in Ukraine: From First Message to Final Photos](img/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.jpeg)
 
 If you live far from Ukraine, it is not always easy to visit a family grave. Work, distance, or travel problems can get in the way. But many people still want to know their loved one's grave is clean and cared for.
 
