@@ -1,0 +1,30 @@
+{
+  "sfx":            { "en": "", "ua": "-ua", "ru": "-ru" },
+  "home":           { "en": "index.html", "ua": "index-ua.html", "ru": "index-ru.html" },
+  "nav_services":   { "en": "What we do", "ua": "Що ми робимо", "ru": "Что мы делаем" },
+  "nav_how":        { "en": "How it works", "ua": "Як це працює", "ru": "Как это работает" },
+  "nav_gallery":    { "en": "Our work", "ua": "Наші роботи", "ru": "Наши работы" },
+  "nav_cta":        { "en": "Get in touch", "ua": "Зв'язатися", "ru": "Связаться" },
+  "footer_tagline": {
+    "en": "Grave care and cemetery maintenance in Kyiv and across Ukraine — for families who live abroad and can't be there themselves. Doing this since 2008.",
+    "ua": "Догляд за могилами та обслуговування кладовищ у Києві та по всій Україні — для сімей за кордоном, які не можуть приїхати самі. Робимо це з 2008 року.",
+    "ru": "Уход за могилами и обслуживание кладбищ в Киеве и по всей Украине — для семей за рубежом, которые не могут приехать сами. Делаем это с 2008 года."
+  },
+  "footer_what":    { "en": "What we do", "ua": "Що ми робимо", "ru": "Что мы делаем" },
+  "footer_services": {
+    "en": "Grave cleaning · Year-round care · Visit & photos · Grave search · Repair & restoration · Fresh flowers",
+    "ua": "Прибирання могил · Цілорічний догляд · Відвідування та фото · Пошук могил · Ремонт та відновлення · Живі квіти",
+    "ru": "Уборка могил · Уход весь год · Визит и фото · Поиск могил · Ремонт и восстановление · Живые цветы"
+  },
+  "footer_learn":   { "en": "Learn more", "ua": "Дізнатися більше", "ru": "Узнать больше" },
+  "footer_about":   { "en": "About us & our history", "ua": "Про нас та наша історія", "ru": "О нас и наша история" },
+  "footer_info":    { "en": "Info & Field Notes", "ua": "Інфо та нотатки", "ru": "Инфо и заметки" },
+  "footer_touch":   { "en": "Get in touch", "ua": "Зв'язатися", "ru": "Связаться" },
+  "footer_send":    { "en": "Send a message →", "ua": "Написати нам →", "ru": "Написать нам →" },
+  "pay_label":      { "en": "We accept", "ua": "Приймаємо", "ru": "Принимаем" },
+  "pay_bank":       { "en": "Bank Transfer", "ua": "Банківський переказ", "ru": "Банковский перевод" },
+  "pay_card":       { "en": "Credit Card (USD/EUR/UAH)", "ua": "Картка (USD/EUR/UAH)", "ru": "Карта (USD/EUR/UAH)" },
+  "privacy":        { "en": "Privacy Policy", "ua": "Політика конфіденційності", "ru": "Политика конфиденциальности" },
+  "terms":          { "en": "Terms of Service", "ua": "Умови надання послуг", "ru": "Условия предоставления услуг" },
+  "cookies":        { "en": "Cookie Policy", "ua": "Політика cookies", "ru": "Политика cookies" }
+}

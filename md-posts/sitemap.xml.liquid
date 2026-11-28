@@ -1,0 +1,98 @@
+---
+permalink: "sitemap.xml"
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ===== HOMEPAGE ===== -->
+  {% assign homes = "|index-ua|index-ru" | split: "|" %}
+  {% for h in homes %}
+  <url>
+    <loc>https://gravecareukraine.com/{{ h }}</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gravecareukraine.com/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://gravecareukraine.com/index-ua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gravecareukraine.com/index-ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gravecareukraine.com/"/>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>{% if h == "" %}1.0{% else %}0.9{% endif %}</priority>
+  </url>
+  {% endfor %}
+
+  <!-- ===== ABOUT ===== -->
+  {% assign abouts = "about|about-ua|about-ru" | split: "|" %}
+  {% for a in abouts %}
+  <url>
+    <loc>https://gravecareukraine.com/{{ a }}</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gravecareukraine.com/about"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://gravecareukraine.com/about-ua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gravecareukraine.com/about-ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gravecareukraine.com/about"/>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  {% endfor %}
+
+  <!-- ===== FIELD NOTES LISTS ===== -->
+  {% assign lists = "en|ua|ru" | split: "|" %}
+  {% for l in lists %}
+  <url>
+    <loc>https://gravecareukraine.com/info/{{ l }}</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gravecareukraine.com/info/en"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://gravecareukraine.com/info/ua"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gravecareukraine.com/info/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gravecareukraine.com/info/en"/>
+    <lastmod>2026-10-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  {% endfor %}
+
+  
+  <!-- ===== ARTICLES (automatic) ===== -->
+  {% for item in collections.all %}
+    {% if item.data.slug %}
+      {% if item.data.lang %}
+
+  <url>
+    <loc>https://gravecareukraine.com{{ item.url }}</loc>
+
+    {% for s in collections.all %}
+      {% if s.data.slug == item.data.slug %}
+        {% if s.data.lang == "en" %}
+    <xhtml:link rel="alternate" hreflang="en" href="https://gravecareukraine.com{{ s.url }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gravecareukraine.com{{ s.url }}"/>
+        {% elsif s.data.lang == "ua" %}
+    <xhtml:link rel="alternate" hreflang="uk" href="https://gravecareukraine.com{{ s.url }}"/>
+        {% elsif s.data.lang == "ru" %}
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gravecareukraine.com{{ s.url }}"/>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+
+    <lastmod>{{ item.data.dateModified | default: item.data.datePublished }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+
+
+  <!-- ===== LEGAL ===== -->
+  {% assign legal = "privacy|terms|cookies" | split: "|" %}
+  {% assign langs = "|-ua|-ru" | split: "|" %}
+  {% for sfx in langs %}{% for p in legal %}
+  <url>
+    <loc>https://gravecareukraine.com/{{ p }}{{ sfx }}</loc>
+    <lastmod>2026-05-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>{% if p == "cookies" %}0.1{% else %}0.2{% endif %}</priority>
+  </url>
+  {% endfor %}{% endfor %}
+
+</urlset>

@@ -1,0 +1,29 @@
+{% assign pagetype = "article" %}{% include "header.liquid" %}
+<article class="post">
+
+  <div class="post-body">
+
+  <div class="info-hero">
+    <div class="info-hero-inner">
+      <h1>{{ title }}</h1>
+      <p>{{ description }}</p>
+        {% assign tag_list = tags | split: "," %}
+        <p class="info-hero-eyebrow">
+          {% for tag in tag_list %}
+            <span class="tag-pill">{{ tag | strip }}</span>
+          {% endfor %}
+      </p>
+    </div>
+  </div>
+
+<div class="article-list">
+
+<div class="article-desc">{{ content }}</div>
+
+</div>
+
+  </div>
+
+</article>
+
+{% include "footer.liquid" %}
