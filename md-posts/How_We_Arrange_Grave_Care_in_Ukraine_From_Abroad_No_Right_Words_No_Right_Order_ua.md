@@ -8,7 +8,7 @@ slug: "how-to-arrange-grave-care-in-ukraine-from-abroad"
 lang: "ua"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "how-to-arrange-grave-care-in-ukraine-from-abroad-ua.html"
+permalink: "info/how-to-arrange-grave-care-in-ukraine-from-abroad-ua.html"
 ---
 
 Не треба добирати правильні слова чи вагатись: чи достатньо тієї інформації, яка у вас є. Напишіть просто, як розповіли б знайомому — ми спілкуємось, а не обробляємо конвеєр замовлень, де автоматично відкидається все, що не відповідає шаблону.

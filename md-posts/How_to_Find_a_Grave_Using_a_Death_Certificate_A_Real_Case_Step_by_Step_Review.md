@@ -8,7 +8,7 @@ slug: "how-to-find-a-grave-using-a-death-certificate"
 lang: "en"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "how-to-find-a-grave-using-a-death-certificate.html"
+permalink: "info/how-to-find-a-grave-using-a-death-certificate.html"
 ---
 
 Not knowing exactly where a loved one is buried is more common than most people expect. Family records get lost over the decades, cemeteries change, relatives who knew the details pass away themselves, and sometimes the only document left is a death certificate — with no clear indication of where the actual burial took place.

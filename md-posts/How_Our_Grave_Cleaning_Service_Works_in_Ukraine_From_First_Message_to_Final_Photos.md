@@ -8,7 +8,7 @@ slug: "how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-fin
 lang: "en"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.html"
+permalink: "info/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.html"
 ---
 
 ![How Our Grave Cleaning Service Works in Ukraine: From First Message to Final Photos](info/img/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.jpeg)

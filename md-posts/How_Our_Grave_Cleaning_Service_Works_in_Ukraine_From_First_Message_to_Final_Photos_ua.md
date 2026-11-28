@@ -1,14 +1,14 @@
 ---
 title: "Як працює наша послуга прибирання могил в Україні: від першого повідомлення до фінальних фото"
 description: "Простий, покроковий опис нашої послуги прибирання могил в Україні — як ви зв'язуєтесь з нами, як ми знаходимо могилу, що відбувається на кладовищі, і що ви отримуєте після."
-tags: "догляд за могилами, прибирання могил"
+tags: "прибирання могил"
 datePublished: "2026-08-10"
 dateModified: "2026-08-10"
 slug: "how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos"
 lang: "ua"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos-ua.html"
+permalink: "info/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos-ua.html"
 ---
 
 ![Як працює наша послуга прибирання могил в Україні: від першого повідомлення до фінальних фото](img/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.jpeg)

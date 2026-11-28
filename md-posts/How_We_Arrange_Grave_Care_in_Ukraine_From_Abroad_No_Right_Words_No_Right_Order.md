@@ -8,7 +8,7 @@ slug: "how-to-arrange-grave-care-in-ukraine-from-abroad"
 lang: "en"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "how-to-arrange-grave-care-in-ukraine-from-abroad.html"
+permalink: "info/how-to-arrange-grave-care-in-ukraine-from-abroad.html"
 ---
 
 You don't have to know the right words, the right order, or the right amount of detail. Tell us what you know, the way you'd tell a person because that's exactly who reads it.

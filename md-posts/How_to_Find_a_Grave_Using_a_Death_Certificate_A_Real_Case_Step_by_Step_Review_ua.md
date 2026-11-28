@@ -8,7 +8,7 @@ slug: "how-to-find-a-grave-using-a-death-certificate"
 lang: "ua"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "how-to-find-a-grave-using-a-death-certificate-ua.html"
+permalink: "info/how-to-find-a-grave-using-a-death-certificate-ua.html"
 ---
 
 Не знати точного місця поховання близької людини — набагато поширеніша ситуація, ніж здається більшості людей. Сімейні документи губляться з роками, кладовища змінюються, родичі, які знали всі деталі, відходять у вічність, і часом єдиним документом, що залишається, є свідоцтво про смерть — без жодної інформації про те, де саме відбулося поховання.

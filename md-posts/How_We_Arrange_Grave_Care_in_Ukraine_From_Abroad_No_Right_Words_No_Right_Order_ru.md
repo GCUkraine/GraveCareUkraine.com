@@ -8,7 +8,7 @@ slug: "how-to-arrange-grave-care-in-ukraine-from-abroad"
 lang: "ru"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "how-to-arrange-grave-care-in-ukraine-from-abroad-ru.html"
+permalink: "info/how-to-arrange-grave-care-in-ukraine-from-abroad-ru.html"
 ---
 
 Не нужно подбирать правильные слова или думать, достаточно ли у вас информации. Напишите просто, как рассказали бы знакомому — мы общаемся, а не обрабатываем конвейер заказов, где автоматически отклоняется всё, что не соответствует шаблону.

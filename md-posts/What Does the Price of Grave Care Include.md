@@ -8,7 +8,7 @@ slug: "what-does-the-price-of-grave-care-include"
 lang: "en"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "what-does-the-price-of-grave-care-include.html"
+permalink: "info/what-does-the-price-of-grave-care-include.html"
 ---
 
 What does the price of grave care include? It's always more than just cleaning.

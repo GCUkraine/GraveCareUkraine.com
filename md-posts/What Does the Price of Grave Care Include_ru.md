@@ -8,7 +8,7 @@ slug: "what-does-the-price-of-grave-care-include"
 lang: "ru"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "what-does-the-price-of-grave-care-include-ru.html"
+permalink: "info/what-does-the-price-of-grave-care-include-ru.html"
 ---
 
 Что входит в стоимость ухода за могилой — это всегда больше, чем просто уборка.

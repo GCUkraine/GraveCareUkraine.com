@@ -8,7 +8,7 @@ slug: "what-does-the-price-of-grave-care-include"
 lang: "ua"
 layout: "post.liquid"
 rootPath: "../"
-permalink: "what-does-the-price-of-grave-care-include-ua.html"
+permalink: "info/what-does-the-price-of-grave-care-include-ua.html"
 ---
 
 Що входить у вартість догляду за могилою — це завжди більше, ніж просто прибирання.
