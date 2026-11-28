@@ -15,7 +15,7 @@ permalink: "how-to-find-a-grave-using-a-death-certificate-ua.html"
 
 Це історія одного такого випадку: клієнт звернувся до нас, маючи лише свідоцтво про смерть, а ми, спираючись лише на цей документ, змогли встановити точне місце поховання.
 
-![знайти могилу за свідоцтвом про смерть](img/how-to-find-a-grave-using-a-death-certificate-2.jpeg)
+![знайти могилу за свідоцтвом про смерть](info/img/how-to-find-a-grave-using-a-death-certificate-2.jpeg)
 
 **Чи справді можна знайти могилу лише за свідоцтвом про смерть?**
 
@@ -47,7 +47,7 @@ permalink: "how-to-find-a-grave-using-a-death-certificate-ua.html"
 
 Коли ми отримали точну інформацію, одразу повідомили про це клієнта. Лише після цього — коли вже було що перевіряти на місці — ми попросили невелику передоплату перед виїздом на кладовище. Саме тоді з'явився сенс переходити до наступного етапу роботи.
 
-![знайти могилу за свідоцтвом про смерть](img/how-to-find-a-grave-using-a-death-certificate-1.jpeg)
+![знайти могилу за свідоцтвом про смерть](info/img/how-to-find-a-grave-using-a-death-certificate-1.jpeg)
 
 ## Крок 6 — Перевірка могили на місці
 
@@ -57,7 +57,7 @@ permalink: "how-to-find-a-grave-using-a-death-certificate-ua.html"
 
 Коли місце було підтверджене, ми виявили, що поруч із могилою впало дерево. Ні ми, ні клієнт не знали про це заздалегідь. Ми виконали погоджене прибирання, а видалення дерева запропонували окремою послугою з окремим кошторисом, не додаючи її до вартості робіт без попереднього погодження.
 
-![знайти могилу за свідоцтвом про смерть](img/how-to-find-a-grave-using-a-death-certificate-3.jpeg)
+![знайти могилу за свідоцтвом про смерть](info/img/how-to-find-a-grave-using-a-death-certificate-3.jpeg)
 
 ## Крок 8 — Остаточна оплата після завершення роботи
 
@@ -74,7 +74,7 @@ permalink: "how-to-find-a-grave-using-a-death-certificate-ua.html"
 [Надіслати запит на пошук >]({{ rootPath }}index-ua.html#order)
 
 Оновлення від осені 2026
-![знайти могилу за свідоцтвом про смерть - догляд та прибрано дерево](img/how-to-find-a-grave-using-a-death-certificate-4.jpeg)
+![знайти могилу за свідоцтвом про смерть - догляд та прибрано дерево](info/img/how-to-find-a-grave-using-a-death-certificate-4.jpeg)
 
 ## Часті запитання
 

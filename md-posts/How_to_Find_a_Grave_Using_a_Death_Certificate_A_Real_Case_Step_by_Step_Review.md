@@ -15,7 +15,7 @@ Not knowing exactly where a loved one is buried is more common than most people 
 
 This is the story of one such case: a client who came to us with nothing but a death certificate, and how we worked from that single document to confirm a grave's exact location.
 
-![Find a Grave Using a Death Certificate](img/how-to-find-a-grave-using-a-death-certificate-2.jpeg)
+![Find a Grave Using a Death Certificate](info/img/how-to-find-a-grave-using-a-death-certificate-2.jpeg)
 
 **Can a grave really be found from a death certificate alone?**
 
@@ -45,7 +45,7 @@ This part of the process isn't instant. Some responses come back within days; ot
 
 Once we had a specific location, we contacted the client with what we'd found. Only at this point — once there was something concrete to act on — did we request a small deposit before scheduling a site visit. It made sense to formalize the next step now that there was an actual place to go and verify.
 
-![Find a Grave Using a Death Certificate](img/how-to-find-a-grave-using-a-death-certificate-1.jpeg)
+![Find a Grave Using a Death Certificate](info/img/how-to-find-a-grave-using-a-death-certificate-1.jpeg)
 
 ## Step 6 — Verifying the Grave Onsite
 
@@ -55,7 +55,7 @@ Records and reality don't always match perfectly, so the first thing we did at t
 
 Once the grave was confirmed, we found that a tree nearby had fallen — something neither of us knew about beforehand. We went ahead with the cleaning that had already been agreed with the client, and separately gave a price for removing the tree as its own quoted job, rather than folding it into the visit unannounced. We need a special equipment and allocate more time for it.
 
-![Find a Grave Using a Death Certificate and clean](img/how-to-find-a-grave-using-a-death-certificate-3.jpeg)
+![Find a Grave Using a Death Certificate and clean](info/img/how-to-find-a-grave-using-a-death-certificate-3.jpeg)
 
 ## Step 8 — Final Payment After the Work Was Done
 
@@ -70,7 +70,7 @@ By the end, the client could finally see the grave — photos, coordinates, a ce
 [Send us a search request >]({{ rootPath }}index.html#order)
 
 Update from Autumn 2026
-![Find a Grave Using a Death Certificate and clean](img/how-to-find-a-grave-using-a-death-certificate-4.jpeg)
+![Find a Grave Using a Death Certificate and clean](info/img/how-to-find-a-grave-using-a-death-certificate-4.jpeg)
 
 ## Frequently Asked Questions
 
