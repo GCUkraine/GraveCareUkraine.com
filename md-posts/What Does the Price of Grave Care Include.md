@@ -1,7 +1,7 @@
 ---
 title: "What Does the Price of Grave Care Include — More Than Just Cleaning"
 description: "How much does grave care cost, and what do you actually get? Here's what is behind GraveCare Ukraine's cleaning, visits, photographs and regular care."
-tags: "grave care, pricing"
+tags: "grave care pricing"
 datePublished: "2026-10-05"
 dateModified: "2026-10-05"
 slug: "what-does-the-price-of-grave-care-include"

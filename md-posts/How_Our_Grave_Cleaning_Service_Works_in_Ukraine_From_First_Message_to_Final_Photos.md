@@ -1,7 +1,7 @@
 ---
 title: "How Our Grave Cleaning Service Works in Ukraine: From First Message to Final Photos"
 description: "A simple, step-by-step look at our grave cleaning service in Ukraine — how you contact us, how we find the grave, what happens at the cemetery, and what you get after."
-tags: "grave care, grave cleaning"
+tags: "grave cleaning"
 datePublished: "2026-08-10"
 dateModified: "2026-08-10"
 slug: "how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos"
@@ -11,7 +11,7 @@ rootPath: "../"
 permalink: "how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.html"
 ---
 
-![How Our Grave Cleaning Service Works in Ukraine: From First Message to Final Photos](img/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.jpeg)
+![How Our Grave Cleaning Service Works in Ukraine: From First Message to Final Photos](/img/how-our-grave-cleaning-service-works-in-ukraine-from-first-message-to-final-photos.jpeg)
 
 If you live far from Ukraine, it is not always easy to visit a family grave. Work, distance, or travel problems can get in the way. But many people still want to know their loved one's grave is clean and cared for.
 

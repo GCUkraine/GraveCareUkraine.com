@@ -1,7 +1,7 @@
 ---
 title: "How We Arrange Grave Care in Ukraine From Abroad — No Right Words, No Right Order"
 description: "You don't need a form or the exact wording. Tell us the situation in your own words — we'll ask what we need and take it from there."
-tags: "grave care, from abroad"
+tags: "grave care from abroad"
 datePublished: "2026-09-14"
 dateModified: "2026-09-14"
 slug: "how-to-arrange-grave-care-in-ukraine-from-abroad"

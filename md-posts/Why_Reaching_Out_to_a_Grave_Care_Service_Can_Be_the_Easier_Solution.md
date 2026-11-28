@@ -1,7 +1,7 @@
 ---
 title: "Why Reaching Out to a Grave Care Service Can Be the Easier Solution"
 description: "Not sure who to ask to care for a family grave in Ukraine? A grave care service means no awkward price talk and clear rules."
-tags: "Grave Care Services"
+tags: "Grave Care Service"
 datePublished: "2026-11-16"
 dateModified: "2026-11-16"
 slug: "why-reaching-out-to-a-grave-care-service-is-a-solution"

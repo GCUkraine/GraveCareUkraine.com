@@ -1,7 +1,7 @@
 ---
 title: "How to Find a Grave Using a Death Certificate: A Real Case, Step by Step Review"
 description: "A real case study: how we located a grave in Ukraine using only a death certificate — the archival search, the timeline, and why we don't ask for payment upfront."
-tags: "grave search, archival research"
+tags: "grave search"
 datePublished: "2026-08-17"
 dateModified: "2026-08-17"
 slug: "how-to-find-a-grave-using-a-death-certificate"
