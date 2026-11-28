@@ -1,136 +1,221 @@
-{% assign sfx = i18n.sfx[lang] %}{% if pagetype == "article" %}{% capture canonical %}https://gravecareukraine.com/info/{{ slug }}{{ sfx }}{% endcapture %}{% assign ogtype = "article" %}{% else %}{% capture canonical %}https://gravecareukraine.com/info/{{ lang }}{% endcapture %}{% assign ogtype = "website" %}{% endif %}<!DOCTYPE html>
-<html lang="{{ lang }}">
-  <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>{{ title }}</title>
-<meta name="description" content="{{ description }}">
-<link rel="canonical" href="{{ canonical }}">
-<meta name="robots" content="index, follow">
-
-<!-- Open Graph / social sharing -->
-<meta property="og:type" content="{{ ogtype }}">
-<meta property="og:title" content="{{ title }}">
-<meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ canonical }}">
-<meta property="og:site_name" content="GraveCareUkraine">
-
-<!-- Twitter / X -->
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="{{ title }}">
-<meta name="twitter:description" content="{{ description }}">
-
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-KCTXPQPL');</script>
-<!-- End Google Tag Manager -->
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ rootPath }}styles.css">
-
-<!-- Structured data: Organization -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://gravecareukraine.com/#organization",
-  "name": "GraveCareUkraine",
-  "url": "https://gravecareukraine.com/",
-  "sameAs": [
-    "https://x.com/Gravecacare_UA",
-    "https://www.facebook.com/profile.php?id=100011780959999",
-    "https://www.pinterest.com/GraveCareUkraine/gravecare-in-kyiv/",
-    "https://www.instagram.com/gravecareukraine/"
-  ]
-}
-</script>
-
-<!-- Structured data: WebSite -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": "https://gravecareukraine.com/#website",
-  "url": "https://gravecareukraine.com/",
-  "name": "GraveCareUkraine",
-  "publisher": {
-    "@id": "https://gravecareukraine.com/#organization"
-  }
-}
-</script>
-
-{% if pagetype == "article" %}
-<!-- Structured data: Article -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "@id": "{{ canonical }}#article",
-  "url": "{{ canonical }}",
-  "headline": "{{ title }}",
-  "description": "{{ description }}",
-  "inLanguage": "{{ lang }}",
-  "author": {
-    "@type": "Organization",
-    "@id": "https://gravecareukraine.com/#organization"
-  },
-  "publisher": {
-    "@id": "https://gravecareukraine.com/#organization"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "{{ canonical }}"
-  }
-}
-</script>
-{% else %}
-<!-- Structured data: Field Notes index -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "@id": "{{ canonical }}#webpage",
-  "url": "{{ canonical }}",
-  "name": "{{ title }}",
-  "description": "{{ description }}",
-  "isPartOf": {
-    "@id": "https://gravecareukraine.com/#website"
-  },
-  "publisher": {
-    "@id": "https://gravecareukraine.com/#organization"
-  },
-  "inLanguage": "{{ lang }}"
-}
-</script>
+{% assign html_lang = lang %}
+{% if lang == "ua" %}
+  {% assign html_lang = "uk" %}
 {% endif %}
 
+{% if pagetype == "article" %}
+
+  {% if lang == "ua" %}
+    {% assign canonical_suffix = "-ua.html" %}
+  {% elsif lang == "ru" %}
+    {% assign canonical_suffix = "-ru.html" %}
+  {% else %}
+    {% assign canonical_suffix = ".html" %}
+  {% endif %}
+
+  {% capture canonical %}https://gravecareukraine.com/info/{{ slug }}{{ canonical_suffix }}{% endcapture %}
+  {% assign ogtype = "article" %}
+
+{% else %}
+
+  {% capture canonical %}https://gravecareukraine.com/info/{{ lang }}.html{% endcapture %}
+  {% assign ogtype = "website" %}
+
+{% endif %}
+
+<!DOCTYPE html>
+<html lang="{{ html_lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="robots" content="index, follow">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="{{ canonical }}">
+
+  <!-- Multilingual alternatives -->
+  {% if pagetype == "article" %}
+
+    <link rel="alternate" hreflang="en"
+      href="https://gravecareukraine.com/info/{{ slug }}.html">
+
+    <link rel="alternate" hreflang="uk"
+      href="https://gravecareukraine.com/info/{{ slug }}-ua.html">
+
+    <link rel="alternate" hreflang="ru"
+      href="https://gravecareukraine.com/info/{{ slug }}-ru.html">
+
+    <link rel="alternate" hreflang="x-default"
+      href="https://gravecareukraine.com/info/{{ slug }}.html">
+
+  {% else %}
+
+    <link rel="alternate" hreflang="en"
+      href="https://gravecareukraine.com/info/en.html">
+
+    <link rel="alternate" hreflang="uk"
+      href="https://gravecareukraine.com/info/ua.html">
+
+    <link rel="alternate" hreflang="ru"
+      href="https://gravecareukraine.com/info/ru.html">
+
+    <link rel="alternate" hreflang="x-default"
+      href="https://gravecareukraine.com/info/en.html">
+
+  {% endif %}
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="{{ ogtype }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:site_name" content="GraveCareUkraine">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ title }}">
+  <meta name="twitter:description" content="{{ description }}">
+
+  <!-- Google Tag Manager -->
+  <script>
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KCTXPQPL');
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ rootPath }}styles.css">
+
+  <!-- Structured data: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gravecareukraine.com/#organization",
+    "name": "GraveCareUkraine",
+    "url": "https://gravecareukraine.com/",
+    "sameAs": [
+      "https://x.com/Gravecacare_UA",
+      "https://www.facebook.com/profile.php?id=100011780959999",
+      "https://www.pinterest.com/GraveCareUkraine/gravecare-in-kyiv/",
+      "https://www.instagram.com/gravecareukraine/"
+    ]
+  }
+  </script>
+
+  <!-- Structured data: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://gravecareukraine.com/#website",
+    "url": "https://gravecareukraine.com/",
+    "name": "GraveCareUkraine",
+    "publisher": {
+      "@id": "https://gravecareukraine.com/#organization"
+    }
+  }
+  </script>
+
+  {% if pagetype == "article" %}
+
+    <!-- Structured data: Article -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "{{ canonical }}#article",
+      "url": "{{ canonical }}",
+      "headline": {{ title | json }},
+      "description": {{ description | json }},
+      "inLanguage": "{{ html_lang }}",
+      "datePublished": "{{ datePublished }}",
+      "dateModified": "{{ dateModified }}",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://gravecareukraine.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://gravecareukraine.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "{{ canonical }}"
+      }
+    }
+    </script>
+
+  {% else %}
+
+    <!-- Structured data: Field Notes index -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "{{ canonical }}#webpage",
+      "url": "{{ canonical }}",
+      "name": {{ title | json }},
+      "description": {{ description | json }},
+      "isPartOf": {
+        "@id": "https://gravecareukraine.com/#website"
+      },
+      "publisher": {
+        "@id": "https://gravecareukraine.com/#organization"
+      },
+      "inLanguage": "{{ html_lang }}"
+    }
+    </script>
+
+  {% endif %}
+
 </head>
+
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KCTXPQPL"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager -->
 
-<!-- FLOATING WHATSAPP BUTTON -->
-<a href="https://wa.me/380730448736" class="wa-float" id="waButton" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
-  <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="">
-</a>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KCTXPQPL"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager -->
 
-<nav>
-  <a href="{{ rootPath }}{{ i18n.home[lang] }}" class="nav-logo">Grave<span>Care</span>Ukraine</a>
-  <ul class="nav-links">
-    <li><a href="{{ rootPath }}{{ i18n.home[lang] }}#services">{{ i18n.nav_services[lang] }}</a></li>
-    <li><a href="{{ rootPath }}{{ i18n.home[lang] }}#how">{{ i18n.nav_how[lang] }}</a></li>
-    <li><a href="{{ rootPath }}{{ i18n.home[lang] }}#gallery">{{ i18n.nav_gallery[lang] }}</a></li>
-  </ul>
-  <a href="{{ rootPath }}{{ i18n.home[lang] }}#order" class="nav-cta">{{ i18n.nav_cta[lang] }}</a>
-  <div class="hamburger" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-  </div>
-</nav>
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/380730448736"
+     class="wa-float"
+     id="waButton"
+     target="_blank"
+     rel="noopener"
+     aria-label="Contact us on WhatsApp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="">
+  </a>
 
+  <nav>
+    <a href="{{ rootPath }}{{ i18n.home[lang] }}" class="nav-logo">
+      Grave<span>Care</span>Ukraine
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="{{ rootPath }}{{ i18n.home[lang] }}#services">{{ i18n.nav_services[lang] }}</a></li>
+      <li><a href="{{ rootPath }}{{ i18n.home[lang] }}#how">{{ i18n.nav_how[lang] }}</a></li>
+      <li><a href="{{ rootPath }}{{ i18n.home[lang] }}#gallery">{{ i18n.nav_gallery[lang] }}</a></li>
+    </ul>
+
+    <a href="{{ rootPath }}{{ i18n.home[lang] }}#order" class="nav-cta">
+      {{ i18n.nav_cta[lang] }}
+    </a>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</body>
+</html>
