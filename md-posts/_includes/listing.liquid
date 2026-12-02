@@ -11,13 +11,13 @@
     <div class="article-date"></div>
   </div>
 </div>
+
 {% assign items = collections.all
-  | where_exp: "item", "item.data.lang == lang"
-  | where_exp: "item", "item.data.slug"
   | sort: "data.datePublished"
+  | where_exp: "item", "item.data.lang == lang"
   | reverse %}
 <div class="article-list">
-  {% for item in collections.all %}
+  {% for item in items %}
     {% if item.data.slug %}
       {% if item.data.lang == lang %}
         <div class="article-row">
