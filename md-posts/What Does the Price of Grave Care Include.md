@@ -23,6 +23,8 @@ You're trusting us with your request without being there yourself. So we need to
 
 There's a lot more behind one cemetery visit than what the client actually sees.
 
+![What Does the Price of Grave Care Include](img/grave-care-price.jpeg)
+
 ## The Cleaning Itself
 
 The scope of work depends on what we agree with you. It can mean cleaning the grave and washing the monument, clearing weeds and debris — all part of the base cleaning price.
