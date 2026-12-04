@@ -1,128 +1,145 @@
-# GraveCareUkraine.com
+# GraveCareUkraine.com — Website Guide
 
-Live site: https://gravecareuakraine.com  
-Netlify preview: https://superlative-dragon-986bcd.netlify.app  
-GitHub repo: https://github.com/GCUkraine/GraveCareUkraine.com
-
----
-
-## How the site works
-
-```
-You edit index.html (on GitHub or locally)
-        ↓
-Commit to main branch
-        ↓
-Netlify auto-detects the commit
-        ↓
-Site is live in ~45 seconds
-```
-
-No build step. No scripts. index.html IS the website.
+**Live website:** https://gravecareukraine.com  
+**GitHub:** https://github.com/GCUkraine/GraveCareUkraine.com  
+**Hosting:** Netlify (automatic deployment from `main`)
 
 ---
 
-## Files
+## 1. How the website works
 
+The website has two parts:
+
+**Main website**
+- Static HTML files.
+- No build process.
+- Edit files directly.
+- Commit and push to GitHub.
+- Netlify publishes changes automatically.
+
+**Field Notes (`/info/`)**
+- Built with Eleventy 3 and Liquid templates.
+- Articles are written in Markdown.
+- Requires a build before publishing.
+
+## 2. Important folders and files
+
+```text
+md-posts/                 ← Field Notes source files
+  _includes/              ← Page templates
+  _data/i18n.json         ← Translations for interface
+  img/                    ← Article photos
+  *.md                    ← English articles
+  *_ua.md                 ← Ukrainian articles
+  *_ru.md                 ← Russian articles
+  sitemap.xml.liquid      ← Sitemap template
+
+GCU/                      ← Published website
+  index.html              ← English homepage
+  index-ua.html           ← Ukrainian homepage
+  index-ru.html           ← Russian homepage
+  about*.html             ← About pages
+  styles.css              ← Shared stylesheet
+  info/                   ← Generated Field Notes pages
+  sitemap.xml             ← Generated sitemap
+
+package.json              ← Build commands
+eleventy.config.mjs       ← Eleventy configuration
 ```
-index.html      ← THE WEBSITE — edit this to change anything
-success.html    ← Page shown after order form is submitted
-README.md       ← This file
-.gitignore      ← Keeps junk files (.DS_Store etc) off GitHub
-```
 
----
+## 3. Editing the main website
 
-## How to edit content
+Edit the relevant HTML file directly.
 
-### Option A — GitHub browser (recommended, works on phone)
-1. Go to: https://github.com/GCUkraine/GraveCareUkraine.com/edit/main/index.html
-2. Make your changes
-3. Click "Commit changes" → "Commit directly to main" → green button
-4. Wait 45 seconds → site is updated. Bookmark that URL.
+For example:
+- `GCU/index.html` — English homepage
+- `GCU/index-ua.html` — Ukrainian homepage
+- `GCU/index-ru.html` — Russian homepage
+- `GCU/styles.css` — Shared styling
 
-### Option B — Local editor (VS Code etc.)
+Commit and push your changes to `main`.
+
+Netlify deploys automatically.
+
+## 4. Publishing Field Notes articles
+
+Article source files belong in `md-posts/`.
+
+The process:
+
+1. Prepare the Ukrainian article.
+2. Approve the Ukrainian version.
+3. Prepare English and Russian versions.
+4. Approve all three versions.
+5. Add photos to `md-posts/img/`, if applicable.
+6. Build the website.
+7. Check the generated pages and sitemap.
+8. Commit the source files and generated output.
+9. Push to GitHub.
+
+**Build commands:**
+
 ```bash
-git pull
-# edit index.html
-git add index.html
-git commit -m "describe what you changed"
-git push
+npm install
+npm run build
 ```
 
-### Option C — Ask Claude
-Paste the section you want changed and describe what you want.
-Claude edits it and gives you the updated block to paste in.
+For local preview:
 
----
-
-## What to edit — use Ctrl+F to find these in index.html
-
-| What | Search for |
-|---|---|
-| WhatsApp number | wa.me/ |
-| Email address | mailto: |
-| Hero headline | You are far away |
-| Hero subtext | We care for the graves |
-| Stats (1000+, 17yr, 16 cities) | stat-num |
-| Service names/prices | service-name |
-| Testimonials | testimonial-text |
-| Cities list | city-tag |
-| Guarantee text | Our guarantee |
-
----
-
-## Order form — setup & notifications
-
-Form uses Netlify Forms (free, 100 submissions/month).
-
-### Activate (one-time)
-Submit a test order on the live site → go to Netlify dashboard → Forms tab → order-request appears.
-
-### Email notifications on every order
-Netlify → Forms → order-request → Form notifications → Add notification → Email notification → enter your email → Save.
-
-### See all submissions
-Netlify dashboard → Forms → order-request.
-
-### Optional: Zapier → WhatsApp/Gmail alert (free, 100/month)
-Trigger: Netlify → New Form Submission (order-request)
-Action: Gmail → Send email to yourself
-
----
-
-## Delete a file from GitHub
-
-Browser: open file → trash icon → Commit changes
-
-Terminal:
 ```bash
-git rm filename
-git commit -m "remove filename"
-git push
+npm run serve
 ```
 
-## Remove .DS_Store already on GitHub
-```bash
-git rm --cached .DS_Store
-git commit -m "Remove .DS_Store"
-git push
+Important:
+- All three language versions must be published together.
+- Do not edit generated article HTML directly.
+- Edit Markdown files or templates instead.
+- Never replace or empty the entire `GCU/` folder.
+- Generated files in `GCU/` must also be committed.
+
+## 5. Article URLs
+
+Articles follow this structure:
+
+```text
+/info/article-slug.html
+/info/article-slug-ua.html
+/info/article-slug-ru.html
 ```
+
+Listing pages:
+
+```text
+/info/en.html
+/info/ua.html
+/info/ru.html
+```
+
+The Markdown frontmatter controls the final URL through `permalink`.
+
+## 6. Sitemap and SEO
+
+The sitemap is generated automatically during the Eleventy build.
+
+It includes:
+- Main website pages.
+- Field Notes articles.
+- Ukrainian, English and Russian versions.
+- Language alternatives (hreflang).
+- Last-modified dates.
+
+After adding or changing pages, check the generated `GCU/sitemap.xml`.
+
+## 7. Important rules
+
+- Work from the GitHub repository, not outdated local copies.
+- Keep all language versions consistent.
+- Use real photographs for case studies.
+- Never invent customer stories, figures or service promises.
+- Keep customer information anonymous.
+- Preserve canonical URLs and hreflang settings.
+- Check generated pages before publishing.
 
 ---
 
-## Connect domain (one-time)
-1. Netlify → Site configuration → Domain management → Add custom domain → gravecareuakraine.com
-2. At Namecheap add:
-   - A record: @ → 75.2.60.5
-   - CNAME: www → superlative-dragon-986bcd.netlify.app
-3. SSL activates automatically
-
----
-
-## Coming soon
-- Google Sheets sync (edit in spreadsheet, click button → site updates)
-- Decap CMS (visual admin panel at /admin)
-- Russian & Ukrainian versions (index-ru.html, index-uk.html)
-- Gallery page with before/after photos
-- City landing pages (/kyiv, /kharkiv) for SEO
+**Main principle:** Edit static HTML directly. Edit Field Notes through Markdown and Eleventy. Push everything to GitHub and let Netlify deploy it.
