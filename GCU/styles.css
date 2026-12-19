@@ -315,6 +315,109 @@ article.post .article-desc hr { border: none; border-top: 1px solid var(--border
   .info-hero { padding: 40px 0 32px; }
 }
 
+
+/* ============================================================
+   ARTICLE TABLES — ALL POSTS
+   ============================================================ */
+
+article.post .article-desc {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--stone-light) var(--parchment);
+}
+
+article.post .article-desc table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  margin: 1.75rem 0;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.84rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* Table headings */
+
+article.post .article-desc th {
+  padding: 14px 13px;
+  background: var(--moss);
+  color: var(--white);
+  font-size: 0.73rem;
+  font-weight: 600;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  border: none;
+}
+
+/* First header cell */
+
+article.post .article-desc th:first-child {
+  background: var(--parchment-dark);
+  color: var(--stone);
+  border-right: 1px solid var(--border);
+}
+
+/* Table cells */
+
+article.post .article-desc td {
+  padding: 15px 13px;
+  color: var(--stone-mid);
+  vertical-align: top;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+
+article.post .article-desc td:last-child {
+  border-right: none;
+}
+
+/* First column — row labels */
+
+article.post .article-desc tbody td:first-child {
+  background: var(--parchment);
+  color: var(--stone);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Alternating rows */
+
+article.post .article-desc tbody tr:nth-child(even) td:not(:first-child) {
+  background: #FAF9F6;
+}
+
+/* Hover */
+
+article.post .article-desc tbody tr:hover td:not(:first-child) {
+  background: #F1F4ED;
+}
+
+/* Last row */
+
+article.post .article-desc tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Mobile — horizontal scrolling */
+
+@media (max-width: 640px) {
+  article.post .article-desc table {
+    min-width: 660px;
+    font-size: 0.8rem;
+  }
+
+  article.post .article-desc th,
+  article.post .article-desc td {
+    padding: 12px 11px;
+  }
+}
+
 /* ============================================================
    MOBILE
    ============================================================ */
