@@ -320,11 +320,7 @@ article.post .article-desc hr { border: none; border-top: 1px solid var(--border
    ARTICLE TABLES — ALL POSTS
    ============================================================ */
 
-article.post .article-desc {
-  overflow-x: auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--stone-light) var(--parchment);
-}
+/* Desktop — standard table */
 
 article.post .article-desc table {
   width: 100%;
@@ -338,9 +334,8 @@ article.post .article-desc table {
   font-size: 0.84rem;
   line-height: 1.6;
   text-align: left;
+  overflow: hidden;
 }
-
-/* Table headings */
 
 article.post .article-desc th {
   padding: 14px 13px;
@@ -354,15 +349,11 @@ article.post .article-desc th {
   border: none;
 }
 
-/* First header cell */
-
 article.post .article-desc th:first-child {
   background: var(--parchment-dark);
   color: var(--stone);
   border-right: 1px solid var(--border);
 }
-
-/* Table cells */
 
 article.post .article-desc td {
   padding: 15px 13px;
@@ -377,8 +368,6 @@ article.post .article-desc td:last-child {
   border-right: none;
 }
 
-/* First column — row labels */
-
 article.post .article-desc tbody td:first-child {
   background: var(--parchment);
   color: var(--stone);
@@ -386,35 +375,131 @@ article.post .article-desc tbody td:first-child {
   font-weight: 600;
 }
 
-/* Alternating rows */
-
 article.post .article-desc tbody tr:nth-child(even) td:not(:first-child) {
   background: #FAF9F6;
 }
-
-/* Hover */
 
 article.post .article-desc tbody tr:hover td:not(:first-child) {
   background: #F1F4ED;
 }
 
-/* Last row */
-
 article.post .article-desc tbody tr:last-child td {
   border-bottom: none;
 }
 
-/* Mobile — horizontal scrolling */
+
+/* ============================================================
+   MOBILE — STACKED ROWS
+   ============================================================ */
 
 @media (max-width: 640px) {
-  article.post .article-desc table {
-    min-width: 660px;
-    font-size: 0.8rem;
+
+  article.post .article-desc {
+    overflow-x: visible;
   }
 
-  article.post .article-desc th,
-  article.post .article-desc td {
-    padding: 12px 11px;
+  article.post .article-desc table {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    overflow: visible;
+  }
+
+  article.post .article-desc thead {
+    display: none;
+  }
+
+  article.post .article-desc tbody {
+    display: block;
+  }
+
+  article.post .article-desc tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  /* Criterion title */
+
+  article.post .article-desc tbody td:first-child {
+    display: block;
+    padding: 11px 14px;
+    background: var(--parchment-dark);
+    color: var(--stone);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.035em;
+    border: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* Service descriptions */
+
+  article.post .article-desc tbody td:not(:first-child) {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    background: var(--white);
+    color: var(--stone-mid);
+    border: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  article.post .article-desc tbody td:last-child {
+    border-bottom: none;
+  }
+
+  /* Service names — only in first card */
+
+  article.post .article-desc tbody tr:first-child td:not(:first-child)::before {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--moss);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+/* Keep service headings visible on mobile */
+
+article.post .article-desc thead {
+  display: block;
+  margin-bottom: 0;
+}
+
+article.post .article-desc thead tr {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: var(--moss);
+  border-radius: var(--radius) var(--radius) 0 0;
+  overflow: hidden;
+}
+
+article.post .article-desc thead th {
+  display: block;
+  padding: 10px 7px;
+  background: var(--moss);
+  color: var(--white);
+  font-size: 0.65rem;
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+article.post .article-desc thead th:first-child {
+  display: none;
+}
+
+  article.post .article-desc tbody tr:hover td:not(:first-child) {
+    background: var(--white);
   }
 }
 
