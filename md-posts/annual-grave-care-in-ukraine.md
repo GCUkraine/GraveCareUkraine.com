@@ -1,5 +1,5 @@
 ---
-title: "Annual Grave Care Service in Ukraine: How Many Cleanings Are Included and Why It Is Convenient and Cost-Effective"
+title: "Annual Grave Care Service in Ukraine: How Many Cleanings Are Included and Why It Is Convenient and Cheaper for You"
 description: "What an annual grave care service in Ukraine includes: three cleanings in spring, summer and autumn, photos before and after, a 10% discount and other benefits."
 tags: "annual care"
 datePublished: "2026-12-30"
@@ -49,20 +49,21 @@ Annual care is also a chance to:
 
 In general, regular care helps you keep a finger on the pulse.
 
-## Dates: One-Time Cleaning and Annual Care
+## One-Time Cleaning or Annual Care: What Is the Difference
 
-The difference between a one-time cleaning and an agreement for a year is exactly in the dates.
+| | One-time cleaning | Annual care |
+|---|---|---|
+| **Number of cleanings** | 1 | 3 a year: in spring, summer and autumn |
+| **What is included** | One cleaning, photos before and after | Three cleanings, photos before and after each |
+| **Price for 2026 (Kyiv)** | $49 for one cleaning, three separate cleanings cost $147 | $132 for three cleanings, 10% cheaper |
+| **Timing** | Within 2 weeks after payment or after the service is agreed | Within the season on a floating schedule, without a specific date |
+| **Reminders** | You need to order and remind us every time | Not needed: once a year, in March, we check if we continue |
+| **Payment** | Three separate payments | One payment |
+| **Condition of the grave** | You see it after each cleaning you order | Regularly, three times a year |
 
-- **One-time cleaning:** within 2 weeks after we receive the payment or after the service is agreed.
-- **Annual care:** we look after the grave within those months, but not on a specific date. We do it when the conditions are good and it is possible to do the work.
+Why is the price lower? We spend less time on messages: this is time that we both save. We don't need to agree on a new trip every time, and you don't need to remember about it. It is convenient for both of us. One payment instead of three also means fewer transfers and fewer fees. On small amounts the fees can reach 10% (up to $5 for a $49 transfer), so three separate payments with the fees can cost even more than $147.
 
-In annual care we can adjust to your wishes about the time, but we don't guarantee it. If you need a specific date, it is better to order a one-time cleaning, without the annual care discount. We don't guarantee a specific day in that case either. With flowers it is faster: we lay them within a week before your date, but not later than it.
-
-## Why It Is Better Than Three Separate Cleanings
-
-- **Price.** Annual care is 10% cheaper. For Kyiv, with the prices of December 2026, three separate cleanings cost $147, and annual care costs $132.
-- **Less time for messages.** This is time that we both save. We don't need to agree on a new trip every time, and you don't need to remember about it. It is convenient for both of us, so the price is lower.
-- **One payment instead of three.** There are fewer transfers and fewer fees, and on small amounts the fees can reach 10% (up to $5 for a $49 transfer).
+About a specific date: in annual care we can adjust to your wishes about the time, but we don't guarantee it. If you need a specific date, it is better to order a one-time cleaning, without the annual care discount. We don't guarantee a specific day in that case either. With flowers it is faster: we lay them within a week before your date, but not later than it.
 
 ## What Our Clients Choose Most Often
 
