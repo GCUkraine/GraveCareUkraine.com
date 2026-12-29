@@ -59,9 +59,11 @@ In general, regular care helps you keep a finger on the pulse.
 | **Timing** | Within 2 weeks after payment or after the service is agreed | Within the season on a floating schedule, without a specific date |
 | **Reminders** | You need to order and remind us every time | Not needed: once a year, in March, we check if we continue |
 | **Payment** | Three separate payments | One payment |
+| **Transfer fees (approximately)** | $2–5 for each transfer, $6–15 in total | $2–5 for one transfer |
+| **Time for agreeing and paying** | Three times: agreeing, paying and confirming the payment | Once |
 | **Condition of the grave** | You see it after each cleaning you order | Regularly, three times a year |
 
-Why is the price lower? We spend less time on messages: this is time that we both save. We don't need to agree on a new trip every time, and you don't need to remember about it. It is convenient for both of us. One payment instead of three also means fewer transfers and fewer fees. On small amounts the fees can reach 10% (up to $5 for a $49 transfer), so three separate payments with the fees can cost even more than $147.
+Why is the price lower? We spend less time on messages: this is time that we both save. We don't need to agree on a new trip every time, and you don't need to remember about it. It is convenient for both of us. One payment instead of three also means fewer transfers and fewer fees, which you pay on top of the price of the service. Usually it is $2–5 per transfer. There is also your time for agreeing, paying and confirming each transfer. So three separate payments with the fees can cost even more than $147.
 
 About a specific date: in annual care we can adjust to your wishes about the time, but we don't guarantee it. If you need a specific date, it is better to order a one-time cleaning, without the annual care discount. We don't guarantee a specific day in that case either. With flowers it is faster: we lay them within a week before your date, but not later than it.
 
