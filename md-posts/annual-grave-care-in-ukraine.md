@@ -62,8 +62,7 @@ In general, regular care helps you keep a finger on the pulse.
 | **Time for agreeing and paying** | Three times: agreeing, paying and confirming the payment | Once |
 | **Timing** | Within 2 weeks after payment or after the service is agreed | Within the season on a floating schedule, without a specific date |
 | **Adjusting to a date** | Better for a specific date (we don't guarantee the day) | We adjust if possible, but we don't guarantee it |
-| **Reminders** | You need to order and remind us every time | Not needed: once a year, in March, we check if we continue |
-| **Risk of missing a season** | If you don't order, the cleaning will not happen | It does not depend on you |
+| **Reminders and regularity** | You need to order and remind us every time, otherwise the cleaning will not happen | No reminders from your side: once a year, in March, we check if we continue, and you regularly get photos within the season |
 | **Condition of the grave** | You see it after each cleaning you order | Regularly, three times a year, with comments if there are problems |
 
 Why is the price lower? We spend less time on messages: this is time that we both save. We don't need to agree on a new trip every time, and you don't need to remember about it. It is convenient for both of us.
@@ -78,12 +77,12 @@ Annual care is the most popular service among our clients: it is convenient, and
 
 ![Annual Grave Care Service in Ukraine](img/annual-grave-care-service-in-ukraine.jpeg)
 
+
 ## What Is Not Included and What Can Cost Extra
 
 - **Travel outside the city.** For cemeteries outside Kyiv, in other cities, and for trips around Ukraine if a search is needed, we count the distance in both directions and multiply it by $0.40.
 - **Live flowers, painting, repair and other wishes.** These are paid separately.
-- **GPS and a sketch,** if there was no search before.
-- **Grave search,** if the location of the grave is unknown.
+- **Grave search and the location of the grave.** Everything about the location is connected with the search. If the location is unknown, a search is needed, and its result is included in the price of the search: one or several ways to identify the grave quickly (GPS, a description with landmarks, a sketch, extra photos). If the grave was found without a search, coordinates or a description are not given by default, and you can add them separately.
 - **Extra cleanings.** Three cleanings a year are usually enough, but sometimes there is a wish, for example, to lay flowers before a certain date. Then you can order an extra cleaning (more than one per season), and we discuss the price individually in our messages.
 
 ## How to Start and How to Pay
